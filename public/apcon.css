@@ -1,0 +1,45 @@
+/* APCON - theme-safe styling (uses Tabler/GLPI CSS variables so it adapts to
+   light / dark / colored themes). */
+
+.apcon-card {
+    border: 1px solid var(--tblr-border-color, #e6e7e9);
+    background: var(--tblr-card-bg, var(--tblr-bg-surface, #fff));
+    color: var(--tblr-body-color, inherit);
+}
+
+.apcon-card .card-header {
+    background: var(--tblr-card-cap-bg, transparent);
+    color: var(--tblr-body-color, inherit);
+}
+
+.apcon-endpoint:first-child {
+    border-top: 0 !important;
+}
+
+.apcon-values td,
+.apcon-log td,
+.apcon-log th {
+    color: var(--tblr-body-color, inherit);
+    vertical-align: middle;
+}
+
+.apcon-values {
+    background: transparent;
+}
+
+.apcon-values tr td {
+    border-color: var(--tblr-border-color-light, rgba(0, 0, 0, .06));
+}
+
+.apcon-log code,
+.apcon-endpoint code {
+    background: var(--tblr-bg-surface-secondary, rgba(0, 0, 0, .04));
+    color: var(--tblr-body-color, inherit);
+    padding: 1px 5px;
+    border-radius: 4px;
+}
+
+/* Make the multi-select of item types comfortable */
+select[name="itemtypes[]"] {
+    min-height: 110px;
+}
